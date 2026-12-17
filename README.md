@@ -64,9 +64,7 @@ flowchart TD
     classDef progress fill:#312e81,stroke:#818cf8,color:#ffffff,stroke-width:2px
     classDef pending fill:#374151,stroke:#9ca3af,color:#ffffff,stroke-width:2px
 
-    class A,B,C,D completed
-    class E,F,G progress
-    class H,I,J,K,L,M,N,O,P,Q,R pending
+   
 ```
 
 
